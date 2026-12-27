@@ -12,5 +12,5 @@ jobs:
       - run: gradle testDebugUnitTest assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          - name: Run unit tests and build debug APK
-         run: gradle :app:testDebugUnitTest :app:assembleDebug --no-daemon
+          name: AurumScan-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
